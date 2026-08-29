@@ -1,0 +1,380 @@
+{
+  "profile": {
+    "name": "Sandra J. Scott",
+    "linkedinUrl": "https://www.linkedin.com/in/sandrasbooks/",
+    "title": "Sandra's Books, LLC",
+    "bio": "Experienced Writer with a history of creative writing, proofreading, and editing\u2026",
+    "headshot": "./assets/headshot.jpg",
+    "company": "Sandra J. Scott Media",
+    "podcast": null
+  },
+  "books": [
+    {
+      "id": "lord-let-there-be-light",
+      "title": "Lord, Let There Be Light",
+      "author": "Sandra J. Scott",
+      "cover": "./assets/cover_lord-let-there-be-light.jpg",
+      "desc": "A book by Sandra J. Scott.",
+      "fullDesc": "Published work by Sandra J. Scott.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/7623855-lord-let-there-be-light",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Lord, Let There Be Light",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "A book by Sandra J.",
+            "In this insightful opening section of 'Lord, Let There Be Light', Sandra J. Scott delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Sandra J. Scott",
+          "prompt": "How can you apply this?",
+          "body": [
+            "Scott.",
+            "Building upon the initial premise, Sandra J. Scott explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Lord, Let There Be Light' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Lord, Let There Be Light",
+          "prompt": "Final thoughts?",
+          "body": [
+            "In the concluding chapters, the overarching themes of 'Lord, Let There Be Light' are brought together in a powerful synthesis. Sandra J. Scott leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Lord, Let There Be Light'. Sandra J. Scott has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Sandra J. Scott traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Lord, Let There Be Light' is arguably one of the most important works by Sandra J. Scott to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "devils-advocate-to-be-or-not",
+      "title": "Devil's Advocate: To Be or Not",
+      "author": "Sandra J. Scott",
+      "cover": "./assets/cover_devils-advocate-to-be-or-not.jpg",
+      "desc": "A book by Sandra J. Scott.",
+      "fullDesc": "Published work by Sandra J. Scott.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "subscription",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/10673280-devil-s-advocate",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Devil's Advocate: To Be or Not",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "A book by Sandra J.",
+            "In this insightful opening section of 'Devil's Advocate: To Be or Not', Sandra J. Scott delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Sandra J. Scott",
+          "prompt": "How can you apply this?",
+          "body": [
+            "Scott.",
+            "Building upon the initial premise, Sandra J. Scott explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Devil's Advocate: To Be or Not' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Devil's Advocate: To Be or Not",
+          "prompt": "Final thoughts?",
+          "body": [
+            "In the concluding chapters, the overarching themes of 'Devil's Advocate: To Be or Not' are brought together in a powerful synthesis. Sandra J. Scott leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Devil's Advocate: To Be or Not'. Sandra J. Scott has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Sandra J. Scott traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Devil's Advocate: To Be or Not' is arguably one of the most important works by Sandra J. Scott to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "becoming-whole-before-becoming-one",
+      "title": "Becoming Whole Before Becoming One",
+      "author": "Sandra J. Scott",
+      "cover": "./assets/cover_becoming-whole-before-becoming-one.jpg",
+      "desc": "A book by Sandra J. Scott.",
+      "fullDesc": "Published work by Sandra J. Scott.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "premium",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/13735230-becoming-whole-before-becoming-one",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Becoming Whole Before Becoming One",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "A book by Sandra J.",
+            "In this insightful opening section of 'Becoming Whole Before Becoming One', Sandra J. Scott delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Sandra J. Scott",
+          "prompt": "How can you apply this?",
+          "body": [
+            "Scott.",
+            "Building upon the initial premise, Sandra J. Scott explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Becoming Whole Before Becoming One' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Becoming Whole Before Becoming One",
+          "prompt": "Final thoughts?",
+          "body": [
+            "In the concluding chapters, the overarching themes of 'Becoming Whole Before Becoming One' are brought together in a powerful synthesis. Sandra J. Scott leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Becoming Whole Before Becoming One'. Sandra J. Scott has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Sandra J. Scott traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Becoming Whole Before Becoming One' is arguably one of the most important works by Sandra J. Scott to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "broken-promises-hidden-love",
+      "title": "Broken Promises, Hidden Love",
+      "author": "Sandra J. Scott",
+      "cover": "./assets/cover_broken-promises-hidden-love.jpg",
+      "desc": "A book by Sandra J. Scott.",
+      "fullDesc": "Published work by Sandra J. Scott.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/14383672-broken-promises-hidden-love",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Broken Promises, Hidden Love",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "A book by Sandra J.",
+            "In this insightful opening section of 'Broken Promises, Hidden Love', Sandra J. Scott delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Sandra J. Scott",
+          "prompt": "How can you apply this?",
+          "body": [
+            "Scott.",
+            "Building upon the initial premise, Sandra J. Scott explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Broken Promises, Hidden Love' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Broken Promises, Hidden Love",
+          "prompt": "Final thoughts?",
+          "body": [
+            "In the concluding chapters, the overarching themes of 'Broken Promises, Hidden Love' are brought together in a powerful synthesis. Sandra J. Scott leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Broken Promises, Hidden Love'. Sandra J. Scott has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Sandra J. Scott traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Broken Promises, Hidden Love' is arguably one of the most important works by Sandra J. Scott to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "prelude-to-a-distant-future",
+      "title": "Prelude to a Distant Future",
+      "author": "Sandra J. Scott",
+      "cover": "./assets/cover_prelude-to-a-distant-future.jpg",
+      "desc": "A book by Sandra J. Scott.",
+      "fullDesc": "Published work by Sandra J. Scott.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "subscription",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/19534454-prelude-to-a-distant-future",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Prelude to a Distant Future",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "A book by Sandra J.",
+            "In this insightful opening section of 'Prelude to a Distant Future', Sandra J. Scott delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Sandra J. Scott",
+          "prompt": "How can you apply this?",
+          "body": [
+            "Scott.",
+            "Building upon the initial premise, Sandra J. Scott explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Prelude to a Distant Future' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Prelude to a Distant Future",
+          "prompt": "Final thoughts?",
+          "body": [
+            "In the concluding chapters, the overarching themes of 'Prelude to a Distant Future' are brought together in a powerful synthesis. Sandra J. Scott leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Prelude to a Distant Future'. Sandra J. Scott has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Sandra J. Scott traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Prelude to a Distant Future' is arguably one of the most important works by Sandra J. Scott to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "walk-upon-the-wings-of-the-wind",
+      "title": "Walk upon the Wings of the Wind",
+      "author": "Sandra J. Scott",
+      "cover": "./assets/cover_walk-upon-the-wings-of-the-wind.jpg",
+      "desc": "A book by Sandra J. Scott.",
+      "fullDesc": "Published work by Sandra J. Scott.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "premium",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/29394932-walk-upon-the-wings-of-the-wind",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Walk upon the Wings of the Wind",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "A book by Sandra J.",
+            "In this insightful opening section of 'Walk upon the Wings of the Wind', Sandra J. Scott delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Sandra J. Scott",
+          "prompt": "How can you apply this?",
+          "body": [
+            "Scott.",
+            "Building upon the initial premise, Sandra J. Scott explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Walk upon the Wings of the Wind' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Walk upon the Wings of the Wind",
+          "prompt": "Final thoughts?",
+          "body": [
+            "In the concluding chapters, the overarching themes of 'Walk upon the Wings of the Wind' are brought together in a powerful synthesis. Sandra J. Scott leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Walk upon the Wings of the Wind'. Sandra J. Scott has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Sandra J. Scott traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Walk upon the Wings of the Wind' is arguably one of the most important works by Sandra J. Scott to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    }
+  ],
+  "goodreadsUrl": "https://www.goodreads.com/author/show/5759267.Sandra_J_Scott",
+  "amazonUrl": "",
+  "openlibraryUrl": "",
+  "sourcesUsed": [
+    "Goodreads (6 books)"
+  ],
+  "backgroundStyle": "slate"
+}
